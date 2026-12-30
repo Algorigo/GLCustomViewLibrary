@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">GLCustomViewLibraryApp</string>
+    <string name="app_name">압력 분포 샘플</string>
+    <string name="image_seat">시트 이미지에 표시</string>
+    <string name="seat_model">돌려 보는 3D 시트</string>
+    <string name="scattered_sensors">불규칙하게 배치된 센서</string>
+    <string name="edit_position">위치 맞추기</string>
+    <string name="add_points">조절점 추가</string>
+    <string name="surface_twisted">꼬인 부분을 먼저 펴 주세요</string>
+    <string name="edit_state">선택: %1$s, 조절점 %2$d개, 회전 %3$s, 반전 %4$b</string>
+    <string name="rotate_sensor">90° 회전</string>
+    <string name="mirror_sensor">좌우 반전</string>
+    <string name="copy_code">코드 복사</string>
+    <string name="copied">복사하고 로그에도 남겼습니다</string>
+    <string name="edit_hint">점을 끌어 맞추고, 점 사이를 끌면 전체가 움직입니다. 초록색 점은 첫 번째 센서, 화살표는 첫 번째 행의 방향입니다.</string>
+    <string name="reset_rotation">처음 각도로</string>
+    <string name="seat_description">시트의 압력 분포</string>
 </resources>

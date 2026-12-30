@@ -1,5 +1,6 @@
 *.iml
 .gradle
+.kotlin
 /local.properties
 /.idea
 .DS_Store
@@ -7,3 +8,4 @@
 /captures
 .externalNativeBuild
 upload
+*.gpg

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="340dp"
+    android:height="480dp"
+    android:viewportWidth="340"
+    android:viewportHeight="480">
+    <!-- Backrest side -->
+    <path
+        android:fillColor="#171717"
+        android:pathData="M262,112 L281,108 L300,140 Q305,150 304,164 L284,334 Q281,348 270,348 L255,344 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+    <!-- Backrest front -->
+    <path
+        android:fillColor="#242424"
+        android:pathData="M148,316 Q122,284 125,236 Q127,214 137,194 L164,138 Q172,126 203,110 L262,112 Q279,140 278,170 Q266,250 266,346 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+    <!-- Raised sides of the backrest -->
+    <path
+        android:pathData="M182,132 Q152,190 151,240 Q152,286 170,318 M248,120 Q262,160 254,236 Q246,300 244,338"
+        android:strokeColor="#404040"
+        android:strokeWidth="1.5" />
+    <!-- Headrest -->
+    <path
+        android:fillColor="#171717"
+        android:pathData="M262,40 Q280,40 280,56 L281,108 L262,116 Q254,78 262,40 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#242424"
+        android:pathData="M218,38 L262,40 Q254,78 262,116 Q232,120 203,110 Q202,60 218,38 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+    <!-- Cushion body and top -->
+    <path
+        android:fillColor="#171717"
+        android:pathData="M40,354 L170,398 L276,350 L275,392 Q274,400 264,405 L188,440 Q172,447 156,441 L50,402 Q40,398 40,388 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#242424"
+        android:pathData="M48,346 L140,317 Q150,314 162,316 L266,341 Q284,346 268,355 L186,396 Q172,403 156,398 L50,360 Q32,353 48,346 Z"
+        android:strokeColor="#5A5A5A"
+        android:strokeWidth="1.5" />
+</vector>
